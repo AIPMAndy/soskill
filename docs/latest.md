@@ -1,6 +1,6 @@
 # SoSkill Snapshot
 
-- Generated at: `2026-12-12T05:50:14+00:00`
+- Generated at: `2026-12-12T22:03:31+00:00`
 - Total unique skills: `2755`
 
 ## Source Coverage
