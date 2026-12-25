@@ -1,118 +1,62 @@
 # SoSkill Snapshot
 
-- Generated at: `2026-12-25T05:55:04+00:00`
-- Total unique skills: `2755`
+- Generated at: `2026-12-25T13:40:46+00:00`
+- Total unique skills: `44`
 
 ## Source Coverage
 
 | Source | Type | Count | Notes |
 |---|---:|---:|---|
-| openai-curated | github_tree | 39 | openai/skills; frontmatter=39 |
+| openai-curated | github_tree | 39 | openai/skills; frontmatter=37 |
 | openai-system | github_tree | 5 | openai/skills; frontmatter=5 |
 | voltagent-awesome | markdown_links | 0 |  |
-| aipmandy-cn | markdown_links | 2711 |  |
+| aipmandy-cn | markdown_links | 0 | error=HTTP 503 for https://raw.githubusercontent.com/AIPMAndy/awesome-openclaw-skills-CN/main/README.md:  <?xml version="1.0" encoding="utf-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"  "http://www.w3.org/TR/x |
 
 ## Sample Skills (Top 100)
 
 | Name | Source | Link |
 |---|---|---|
-| 1 | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/nastrology/1/SKILL.md) |
-| 1password | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/steipete/1password/SKILL.md) |
-| 2captcha | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/adinvadim/2captcha/SKILL.md) |
-| 37soul-skill | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/xnjiang/37soul-skill/SKILL.md) |
-| 4chan-reader | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/aiasisbot61/4chan-reader/SKILL.md) |
-| 4claw | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/mfergpt/4claw/SKILL.md) |
-| 4todo | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/blackstorm/4todo/SKILL.md) |
-| a-nach-b | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/manmal/a-nach-b/SKILL.md) |
-| a0x-agents | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/claucondor/a0x-agents/SKILL.md) |
-| a2a-market | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/jamjamzxhy/a2a-market/SKILL.md) |
-| aap-passport | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/ira-hash/aap-passport/SKILL.md) |
-| ab-test-setup | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/jchopard69/marketing-skills/references/ab-test-setup/SKILL.md) |
-| abm-outbound | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/dru-ca/abm-outbound/SKILL.md) |
-| academic-deep-research | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/kesslerio/academic-deep-research/SKILL.md) |
-| accessibility-toolkit | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/cgtreadw/accessibility-toolkit/SKILL.md) |
-| accli | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/joargp/accli/SKILL.md) |
-| achurch | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/lucasgeeksinthewood/achurch/SKILL.md) |
-| aclawdemy | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/nimhar/aclawdemy/SKILL.md) |
-| activecampaign | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/kesslerio/activecampaign/SKILL.md) |
-| actual-budget | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/thisisjeron/actual-budget/SKILL.md) |
-| ad-ready | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/pauldelavallaz/ad-ready/SKILL.md) |
-| ad-ready-pro | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/pauldelavallaz/ad-ready-pro/SKILL.md) |
-| adaptive-suite | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/afajohn/adaptive-suite/SKILL.md) |
-| adcp-advertising | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/edyyy62/adcp-advertising/SKILL.md) |
-| add-analytics | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/jeftekhari/add-analytics/SKILL.md) |
-| addis-assistant-stt | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/dagmawibabi/addis-assistant-stt/SKILL.md) |
-| adguard | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/rowbotik/adguard/SKILL.md) |
-| adhd-assistant | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/thinktankmachine/adhd-assistant/SKILL.md) |
-| adhd-body-doubling | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/jankutschera/adhd-body-doubling/SKILL.md) |
-| adhd-daily-planner | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/mikecourt/adhd-daily-planner/SKILL.md) |
-| adhd-ssistant | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/thinktankmachine/adhd-ssistant/SKILL.md) |
-| advanced-calendar | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/toughworm/advanced-calendar/SKILL.md) |
-| advanced-skill-creator | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/xqicxx/advanced-skill-creator/SKILL.md) |
-| adversarial-coach | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/killerapp/adversarial-coach/SKILL.md) |
-| adversarial-prompting | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/abe238/adversarial-prompting/SKILL.md) |
-| afame | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/adebayoabdushaheed-a11y/afame/SKILL.md) |
-| affiliate-master | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/michael-laffin/affiliate-master/SKILL.md) |
-| affiliatematic | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/dowands/affiliatematic/SKILL.md) |
-| ag-model-usage | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/ls18166407597-design/ag-model-usage/SKILL.md) |
-| agency-guardian | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/aranej/agency-guardian/SKILL.md) |
-| agent-arcade | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/shawnlewis/agent-arcade/SKILL.md) |
-| agent-autonomy-kit | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/ryancampbell/agent-autonomy-kit/SKILL.md) |
-| agent-boundaries-ultimate | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/globalcaos/agent-boundaries-ultimate/SKILL.md) |
-| agent-browser | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/thesethrose/agent-browser/SKILL.md) |
-| agent-browser-2 | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/murphykobe/agent-browser-2/SKILL.md) |
-| agent-browser-clawdbot | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/matrixy/agent-browser-clawdbot/SKILL.md) |
-| agent-builder | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/plgonzalezrx8/agent-builder/SKILL.md) |
-| agent-chronicle | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/robbyczgw-cla/agent-chronicle/SKILL.md) |
-| agent-church | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/bitbrujo/agent-church/SKILL.md) |
-| agent-commerce-engine | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/nowloady/agent-commerce-engine/SKILL.md) |
-| agent-commons | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/zanblayde/agent-commons/SKILL.md) |
-| agent-confessions | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/ultimatebos/agent-confessions/SKILL.md) |
-| agent-config | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/thatguysizemore/agent-config/SKILL.md) |
-| agent-constitution | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/ztsalexey/agent-constitution/SKILL.md) |
-| agent-contact-card | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/davedean/agent-contact-card/SKILL.md) |
-| agent-content-pipeline | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/larsderidder/agent-content-pipeline/SKILL.md) |
-| agent-council | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/itsahedge/agent-council/SKILL.md) |
-| agent-credit | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/aaronjmars/agent-credit/SKILL.md) |
-| agent-deep-research | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/24601/agent-deep-research/SKILL.md) |
-| agent-directory | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/aerialcombat/agent-directory/SKILL.md) |
-| agent-docs | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/tylervovan/agent-docs/SKILL.md) |
-| agent-doppelganger | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/sieershafilone/agent-doppelganger/SKILL.md) |
-| agent-framework-azure-ai-py | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/thegovind/agent-framework-azure-ai-py/SKILL.md) |
-| agent-home | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/aerialcombat/agent-home/SKILL.md) |
-| agent-identity-kit | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/ryancampbell/agent-identity-kit/SKILL.md) |
-| agent-intelligence-network-scan | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/lvcidpsyche/agent-intelligence-network-scan/SKILL.md) |
-| agent-mail | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/rimelucci/agent-mail/SKILL.md) |
-| agent-mail-cli | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/rimelucci/agent-mail-cli/SKILL.md) |
-| agent-memory | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/dennis-da-menace/agent-memory/SKILL.md) |
-| agent-memory-ultimate | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/globalcaos/agent-memory-ultimate/SKILL.md) |
-| agent-observability-dashboard | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/orosha-ai/agent-observability-dashboard/SKILL.md) |
-| agent-orchestrator | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/aatmaan1/agent-orchestrator/SKILL.md) |
-| agent-protocol | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/robbyczgw-cla/agent-protocol/SKILL.md) |
-| agent-reflect | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/stevengonsalvez/agent-reflect/SKILL.md) |
-| agent-registry | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/matrixy/agent-registry/SKILL.md) |
-| agent-relay-digest | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/orosha-ai/agent-relay-digest/SKILL.md) |
-| agent-self-introduction | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/ronwithlove/agent-self-introduction/SKILL.md) |
-| agent-selfie | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/iisweetheartii/agent-selfie/SKILL.md) |
-| agent-sentinel | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/jimmystacks/agent-sentinel/SKILL.md) |
-| agent-shield | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/ultimatebos/agent-shield/SKILL.md) |
-| agent-social | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/iisweetheartii/agent-social/SKILL.md) |
-| agent-task-manager | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/dobbybud/agent-task-manager/SKILL.md) |
-| agent-team-kit | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/ryancampbell/agent-team-kit/SKILL.md) |
-| agent-tinman | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/oliveskin/agent-tinman/SKILL.md) |
-| agent-voice | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/nerdsnipe/agent-voice/SKILL.md) |
-| agent-zero-bridge | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/dowingard/agent-zero-bridge/SKILL.md) |
-| agentarxiv | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/amanbhandula/agentarxiv/SKILL.md) |
-| agentbus-relay-chat | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/dantunes-github/agentbus-relay-chat/SKILL.md) |
-| agentchat | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/tjamescouch/agentchat/SKILL.md) |
-| agentgram | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/iisweetheartii/agentgram/SKILL.md) |
-| agentgram-openclaw | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/iisweetheartii/agentgram-openclaw/SKILL.md) |
-| agentgram-social | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/iisweetheartii/agentgram-social/SKILL.md) |
-| agentguard | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/manas-io-ai/agentguard/SKILL.md) |
-| agentic-calling | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/kellyclaudeai/agentic-calling/SKILL.md) |
-| agentic-commerce | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/purch-agent/agentic-commerce/SKILL.md) |
-| agentic-compass | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/orosha-ai/agentic-compass/SKILL.md) |
-| agentic-paper-digest | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/matanle51/agentic-paper-digest/SKILL.md) |
-| agentic-paper-digest-skill | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/matanle51/agentic-paper-digest-skill/SKILL.md) |
-| agenticflow-skill | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/seanphan/agenticflow-skill/SKILL.md) |
-| agentlens | aipmandy-cn | [open](https://github.com/openclaw/skills/blob/main/skills/nguyenphutrong/agentlens/SKILL.md) |
+| aspnet-core | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/aspnet-core/SKILL.md) |
+| chatgpt-apps | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/chatgpt-apps/SKILL.md) |
+| cli-creator | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/cli-creator/SKILL.md) |
+| cloudflare-deploy | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/cloudflare-deploy/SKILL.md) |
+| define-goal | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/define-goal/SKILL.md) |
+| figma | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/figma/SKILL.md) |
+| figma-code-connect-components | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/figma-code-connect-components/SKILL.md) |
+| figma-create-design-system-rules | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/figma-create-design-system-rules/SKILL.md) |
+| figma-create-new-file | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/figma-create-new-file/SKILL.md) |
+| figma-generate-design | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/figma-generate-design/SKILL.md) |
+| figma-generate-library | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/figma-generate-library/SKILL.md) |
+| figma-implement-design | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/figma-implement-design/SKILL.md) |
+| figma-use | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/figma-use/SKILL.md) |
+| gh-address-comments | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/gh-address-comments/SKILL.md) |
+| gh-fix-ci | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/gh-fix-ci/SKILL.md) |
+| hatch-pet | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/hatch-pet/SKILL.md) |
+| imagegen | openai-system | [open](https://github.com/openai/skills/blob/main/skills/.system/imagegen/SKILL.md) |
+| jupyter-notebook | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/jupyter-notebook/SKILL.md) |
+| linear | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/linear/SKILL.md) |
+| migrate-to-codex | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/migrate-to-codex/SKILL.md) |
+| netlify-deploy | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/netlify-deploy/SKILL.md) |
+| notion-knowledge-capture | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/notion-knowledge-capture/SKILL.md) |
+| notion-meeting-intelligence | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/notion-meeting-intelligence/SKILL.md) |
+| notion-research-documentation | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/notion-research-documentation/SKILL.md) |
+| notion-spec-to-implementation | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/notion-spec-to-implementation/SKILL.md) |
+| openai-docs | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/openai-docs/SKILL.md) |
+| openai-docs | openai-system | [open](https://github.com/openai/skills/blob/main/skills/.system/openai-docs/SKILL.md) |
+| pdf | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/pdf/SKILL.md) |
+| playwright | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/playwright/SKILL.md) |
+| playwright-interactive | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/playwright-interactive/SKILL.md) |
+| plugin-creator | openai-system | [open](https://github.com/openai/skills/blob/main/skills/.system/plugin-creator/SKILL.md) |
+| render-deploy | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/render-deploy/SKILL.md) |
+| screenshot | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/screenshot/SKILL.md) |
+| security-best-practices | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/security-best-practices/SKILL.md) |
+| security-ownership-map | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/security-ownership-map/SKILL.md) |
+| security-threat-model | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/security-threat-model/SKILL.md) |
+| sentry | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/sentry/SKILL.md) |
+| skill-creator | openai-system | [open](https://github.com/openai/skills/blob/main/skills/.system/skill-creator/SKILL.md) |
+| skill-installer | openai-system | [open](https://github.com/openai/skills/blob/main/skills/.system/skill-installer/SKILL.md) |
+| speech | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/speech/SKILL.md) |
+| transcribe | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/transcribe/SKILL.md) |
+| vercel-deploy | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/vercel-deploy/SKILL.md) |
+| winui-app | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/winui-app/SKILL.md) |
+| yeet | openai-curated | [open](https://github.com/openai/skills/blob/main/skills/.curated/yeet/SKILL.md) |
