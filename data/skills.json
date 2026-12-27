@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T05:38:48+00:00",
+  "generated_at": "2026-12-27T13:09:30+00:00",
   "total": 2755,
   "sources": [
     {
@@ -9,7 +9,7 @@
       "branch": "main",
       "count": 39,
       "truncated": false,
-      "frontmatter_enriched": 39
+      "frontmatter_enriched": 38
     },
     {
       "source_id": "openai-system",
@@ -18,13 +18,13 @@
       "branch": "main",
       "count": 5,
       "truncated": false,
-      "frontmatter_enriched": 5
+      "frontmatter_enriched": 4
     },
     {
       "source_id": "voltagent-awesome",
       "type": "markdown_links",
-      "readme_url": "https://raw.githubusercontent.com/VoltAgent/awesome-openclaw-skills/main/README.md",
-      "count": 0
+      "count": 0,
+      "error": "HTTP 503 for https://raw.githubusercontent.com/VoltAgent/awesome-openclaw-skills/main/README.md:  <?xml version=\"1.0\" encoding=\"utf-8\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"  \"http://www.w3.org/TR/xht"
     },
     {
       "source_id": "aipmandy-cn",
@@ -7863,7 +7863,7 @@
     {
       "uid": "openai/skills:skills/.curated/cloudflare-deploy/SKILL.md",
       "name": "cloudflare-deploy",
-      "description": "Deploy applications and infrastructure to Cloudflare using Workers, Pages, and related platform services. Use when the user asks to deploy, host, publish, or set up a project on Cloudflare.",
+      "description": "",
       "slug": "cloudflare-deploy",
       "repo": "openai/skills",
       "branch": "main",
@@ -30907,7 +30907,7 @@
     {
       "uid": "openai/skills:skills/.system/skill-installer/SKILL.md",
       "name": "skill-installer",
-      "description": "Install Codex skills into $CODEX_HOME/skills from a curated list or a GitHub repo path. Use when a user asks to list installable skills, install a curated skill, or install a skill from another repo (including private repos).",
+      "description": "",
       "slug": "skill-installer",
       "repo": "openai/skills",
       "branch": "main",

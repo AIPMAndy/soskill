@@ -1,15 +1,15 @@
 # SoSkill Snapshot
 
-- Generated at: `2026-12-27T05:38:48+00:00`
+- Generated at: `2026-12-27T13:09:30+00:00`
 - Total unique skills: `2755`
 
 ## Source Coverage
 
 | Source | Type | Count | Notes |
 |---|---:|---:|---|
-| openai-curated | github_tree | 39 | openai/skills; frontmatter=39 |
-| openai-system | github_tree | 5 | openai/skills; frontmatter=5 |
-| voltagent-awesome | markdown_links | 0 |  |
+| openai-curated | github_tree | 39 | openai/skills; frontmatter=38 |
+| openai-system | github_tree | 5 | openai/skills; frontmatter=4 |
+| voltagent-awesome | markdown_links | 0 | error=HTTP 503 for https://raw.githubusercontent.com/VoltAgent/awesome-openclaw-skills/main/README.md:  <?xml version="1.0" encoding="utf-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"  "http://www.w3.org/TR/xht |
 | aipmandy-cn | markdown_links | 2711 |  |
 
 ## Sample Skills (Top 100)
