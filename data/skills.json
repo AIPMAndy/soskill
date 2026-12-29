@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T22:23:01+00:00",
-  "total": 2755,
+  "generated_at": "2026-12-29T06:59:48+00:00",
+  "total": 2756,
   "sources": [
     {
       "source_id": "openai-curated",
@@ -30,7 +30,7 @@
       "source_id": "aipmandy-cn",
       "type": "markdown_links",
       "readme_url": "https://raw.githubusercontent.com/AIPMAndy/awesome-openclaw-skills-CN/main/README.md",
-      "count": 2711
+      "count": 2712
     }
   ],
   "skills": [
@@ -19700,6 +19700,20 @@
       "path": "skills/psyb0t/mediaproc/SKILL.md",
       "html_url": "https://github.com/openclaw/skills/blob/main/skills/psyb0t/mediaproc/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/openclaw/skills/main/skills/psyb0t/mediaproc/SKILL.md",
+      "source_ids": [
+        "aipmandy-cn"
+      ]
+    },
+    {
+      "uid": "healthvietnam/healthvietnam.com:skills/medical-qa-research/SKILL.md",
+      "name": "medical-qa-research",
+      "description": "",
+      "slug": "medical-qa-research",
+      "repo": "healthvietnam/healthvietnam.com",
+      "branch": "main",
+      "path": "skills/medical-qa-research/SKILL.md",
+      "html_url": "https://github.com/healthvietnam/healthvietnam.com/blob/main/skills/medical-qa-research/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/healthvietnam/healthvietnam.com/main/skills/medical-qa-research/SKILL.md",
       "source_ids": [
         "aipmandy-cn"
       ]

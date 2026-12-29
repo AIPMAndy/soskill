@@ -1,7 +1,7 @@
 # SoSkill Snapshot
 
-- Generated at: `2026-12-28T22:23:01+00:00`
-- Total unique skills: `2755`
+- Generated at: `2026-12-29T06:59:48+00:00`
+- Total unique skills: `2756`
 
 ## Source Coverage
 
@@ -10,7 +10,7 @@
 | openai-curated | github_tree | 39 | openai/skills; frontmatter=39 |
 | openai-system | github_tree | 5 | openai/skills; frontmatter=5 |
 | voltagent-awesome | markdown_links | 0 |  |
-| aipmandy-cn | markdown_links | 2711 |  |
+| aipmandy-cn | markdown_links | 2712 |  |
 
 ## Sample Skills (Top 100)
 
